@@ -1,0 +1,103 @@
+Web Search Application – Requirements Specification & Project Timeline
+1. Project Summary
+
+We are building a cross-platform web search solution that focuses on retrieving results from a single designated website. The system will be available as both a mobile app (iOS & Android) and a responsive web application. It will include features such as smart filtering, highlighted keywords in results, and AI-powered query suggestions to improve search efficiency.
+
+2. Functional Specifications
+
+🔎 Targeted Website Search
+
+Users can type a query into the search bar.
+
+The system will look only within the specified website.
+
+Search results will be ordered by relevance.
+
+📑 Result Presentation
+
+Highlight user-entered keywords in the displayed results.
+
+Show a short preview/snippet of the matching content.
+
+Provide direct links to the corresponding pages.
+
+⚙️ Filtering & Sorting
+
+Allow filtering based on date, category, or content type.
+
+Enable sorting by either relevance or latest published.
+
+🤖 AI-Enhanced Suggestions
+
+Provide related query recommendations.
+
+Support autocomplete as the user types their search.
+
+📱 Multi-Device Support
+
+Native apps for iOS (latest version) and Android (latest version).
+
+Responsive browser app that adapts to both desktop and mobile screens.
+
+3. Non-Functional Specifications
+
+Performance: Results should appear in under 2 seconds on a standard internet connection.
+
+Ease of Use: Minimalist and intuitive interface with a consistent look across platforms.
+
+Compatibility: Mobile – iOS 17+ and Android 14+; Web – Current versions of Chrome, Safari, Firefox, Edge.
+
+Security: Encrypted communication using HTTPS; all APIs secured.
+
+Scalability: Capable of handling 100,000 searches per day without service degradation.
+
+4. BDD (Behavior-Driven Development) Scenarios
+
+Feature: Targeted Website Search
+
+Scenario: User submits a keyword
+
+Given the user is on the search page
+
+When they search for “arc reactor”
+
+Then the application should return a list of pages from the chosen website containing “arc reactor”
+
+And the term “arc reactor” should be highlighted in those results.
+
+Feature: AI-Powered Suggestions
+
+Scenario: User starts typing a query
+
+Given the user is on the search page
+
+When they type “Iron M”
+
+Then the system should propose terms like “Iron Man”, “Iron Man suit”, “Iron Man 2”.
+
+5. Project Roadmap
+Phase	Activities	Timeline	Deliverables
+1	Requirements gathering & design	Aug 4 – Aug 15	Approved requirements + Wireframes
+2	Backend implementation (Search API & AI suggestion engine)	Aug 16 – Sept 15	Functional Search API
+3	Frontend implementation (Web & Mobile interfaces)	Sept 16 – Oct 15	Usable UI across platforms
+4	System integration & testing (BDD/TDD)	Oct 16 – Nov 15	Fully tested integrated build
+5	Beta release	Nov 16 – Nov 30	Beta version delivered to client
+6	Bug fixes & improvements	Dec 1 – Dec 15	Stable release candidate
+7	Production deployment	Dec 20	Final live release
+
+
+6. Final Deliverables
+
+Full requirements document (approved)
+
+Wireframes and visual mockups of UI
+
+Backend Search API with AI-based suggestion module
+
+Native applications for iOS and Android
+
+Responsive web client
+
+Automated test scripts (BDD & TDD)
+
+Final deployment-ready package
