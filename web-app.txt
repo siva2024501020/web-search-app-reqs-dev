@@ -100,4 +100,6 @@ Responsive web client
 
 Automated test scripts (BDD & TDD)
 
-Final deployment-ready package
+Final deployment-ready package. 
+
+Done 
